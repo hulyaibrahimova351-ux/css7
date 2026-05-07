@@ -1,0 +1,33 @@
+body{
+    background-color:#f0f0f0;/*HEX*/
+    font-family:'Roboto',sans-serif ;
+
+}
+/*Cass selector */
+.container{
+    width:500 px;
+    margin:auto;
+    text-align:center;
+    background color:display: rgb(255,255,255);/*RGB*/
+    
+    /*TAG SELECTOR*/
+    P{color: hsl(200;80%,40%);/*hsl*/
+        font-weight:normal;
+    
+}
+/*image*/
+img{
+    width:200px;
+    border-radius:10px;
+
+}
+/*List*/
+ul{
+    list-style-type: none;
+}
+#btn{
+/*ID selector*/
+color :white;
+border-radius:5px;
+}
+
